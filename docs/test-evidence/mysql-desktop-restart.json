@@ -1,0 +1,29 @@
+{
+  "phase": "restart",
+  "checkedAt": "2026-10-16T16:19:26.037Z",
+  "baseUrl": "http://127.0.0.1:8080",
+  "passed": 5,
+  "failed": 0,
+  "results": [
+    {
+      "case": "桌面运行包健康检查",
+      "result": "PASS"
+    },
+    {
+      "case": "BUYER 会话在关闭并重启后保留",
+      "result": "PASS"
+    },
+    {
+      "case": "MERCHANT 会话在关闭并重启后保留",
+      "result": "PASS"
+    },
+    {
+      "case": "ADMIN 会话在关闭并重启后保留",
+      "result": "PASS"
+    },
+    {
+      "case": "商品目录重启后保留且未重复初始化",
+      "result": "PASS"
+    }
+  ]
+}

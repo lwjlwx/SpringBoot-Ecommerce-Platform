@@ -1,0 +1,31 @@
+frontend/node_modules/
+qa/node_modules/
+frontend/dist/
+backend/target/
+backend/src/main/resources/static/assets/
+data/
+logs/
+.runtime/
+.mysql-local/
+.env
+.idea/
+*.iml
+*.log
+*.pid
+
+# Release files
+release/
+
+# Dependencies and build files
+node_modules/
+target/
+dist/
+
+# IDE files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env.*
+!.env.example

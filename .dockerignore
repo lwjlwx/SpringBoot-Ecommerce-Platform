@@ -1,0 +1,13 @@
+.git
+frontend/node_modules
+frontend/dist
+backend/target
+release
+data
+logs
+.runtime
+.mysql-local
+work
+docs
+.env
+

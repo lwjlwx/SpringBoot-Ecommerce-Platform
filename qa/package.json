@@ -1,0 +1,13 @@
+{
+  "name": "yunji-browser-acceptance",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node browser-check.cjs",
+    "test:operations": "node operations-check.cjs",
+    "test:service": "node service-upgrade-check.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "server": "8.0.39",
+  "database": "yunji_mysql_validation",
+  "port": 3307,
+  "ddlMode": "validate",
+  "tables": [
+    "accounts\tInnoDB\tutf8mb4_bin",
+    "addresses\tInnoDB\tutf8mb4_bin",
+    "announcements\tInnoDB\tutf8mb4_bin",
+    "audit_logs\tInnoDB\tutf8mb4_bin",
+    "cart_lines\tInnoDB\tutf8mb4_bin",
+    "categories\tInnoDB\tutf8mb4_bin",
+    "coupon_claims\tInnoDB\tutf8mb4_bin",
+    "coupons\tInnoDB\tutf8mb4_bin",
+    "favorites\tInnoDB\tutf8mb4_bin",
+    "login_sessions\tInnoDB\tutf8mb4_bin",
+    "order_items\tInnoDB\tutf8mb4_bin",
+    "products\tInnoDB\tutf8mb4_bin",
+    "purchase_orders\tInnoDB\tutf8mb4_bin",
+    "reviews\tInnoDB\tutf8mb4_bin"
+  ],
+  "imageColumns": [
+    "order_items\t400",
+    "products\t400"
+  ],
+  "tls": "Ssl_cipher\tTLS_AES_256_GCM_SHA384",
+  "negativeStockRows": 0,
+  "duplicateRequestKeys": 0
+}

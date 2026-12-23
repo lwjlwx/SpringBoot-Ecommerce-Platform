@@ -1,0 +1,134 @@
+{
+  "suite": "service-upgrade",
+  "baseUrl": "http://127.0.0.1:8091",
+  "generatedAt": "2026-11-16T10:08:54+0800",
+  "passed": 25,
+  "total": 25,
+  "results": [
+    {
+      "case": "新订单生成持久化时间线",
+      "result": "PASS",
+      "durationMs": 0
+    },
+    {
+      "case": "幂等下单不重复写入订单节点",
+      "result": "PASS",
+      "durationMs": 84
+    },
+    {
+      "case": "其他买家不能读取订单时间线",
+      "result": "PASS",
+      "durationMs": 38
+    },
+    {
+      "case": "其他商家不能读取订单时间线",
+      "result": "PASS",
+      "durationMs": 40
+    },
+    {
+      "case": "归属商家与管理员可读时间线",
+      "result": "PASS",
+      "durationMs": 80
+    },
+    {
+      "case": "未登录不能读取消息或工单",
+      "result": "PASS",
+      "durationMs": 17
+    },
+    {
+      "case": "无法对他人订单发起工单",
+      "result": "PASS",
+      "durationMs": 28
+    },
+    {
+      "case": "商家不能以买家身份创建工单",
+      "result": "PASS",
+      "durationMs": 25
+    },
+    {
+      "case": "拒绝非法工单分类",
+      "result": "PASS",
+      "durationMs": 36
+    },
+    {
+      "case": "工单正文中文emoji入库且三方可见",
+      "result": "PASS",
+      "durationMs": 124
+    },
+    {
+      "case": "工单列表详情回复严格按归属隔离",
+      "result": "PASS",
+      "durationMs": 224
+    },
+    {
+      "case": "拒绝空白回复",
+      "result": "PASS",
+      "durationMs": 27
+    },
+    {
+      "case": "买家不能代替商家标记已解决",
+      "result": "PASS",
+      "durationMs": 30
+    },
+    {
+      "case": "商家处理和回复实际保存",
+      "result": "PASS",
+      "durationMs": 50
+    },
+    {
+      "case": "商家回复产生关联工单的买家通知",
+      "result": "PASS",
+      "durationMs": 0
+    },
+    {
+      "case": "他人不能将买家消息标记已读",
+      "result": "PASS",
+      "durationMs": 28
+    },
+    {
+      "case": "单条消息已读状态持久化",
+      "result": "PASS",
+      "durationMs": 34
+    },
+    {
+      "case": "买家可重新打开已解决工单",
+      "result": "PASS",
+      "durationMs": 23
+    },
+    {
+      "case": "管理员介入留言保留角色身份",
+      "result": "PASS",
+      "durationMs": 37
+    },
+    {
+      "case": "关闭工单后禁止继续追加消息",
+      "result": "PASS",
+      "durationMs": 18
+    },
+    {
+      "case": "工单处理不会直接改变订单付款状态",
+      "result": "PASS",
+      "durationMs": 31
+    },
+    {
+      "case": "支付写入订单事件并拒绝重复支付",
+      "result": "PASS",
+      "durationMs": 71
+    },
+    {
+      "case": "发货收货节点按时间顺序返回",
+      "result": "PASS",
+      "durationMs": 75
+    },
+    {
+      "case": "全部已读仅影响当前用户",
+      "result": "PASS",
+      "durationMs": 93
+    },
+    {
+      "case": "商品与订单历史图片统一使用本地真实照片",
+      "result": "PASS",
+      "durationMs": 21
+    }
+  ]
+}

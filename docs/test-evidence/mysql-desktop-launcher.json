@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-10-17T00:20:17.7234144+08:00",
+  "desktopPath": "D:\\Desktop\\SpringBoot电商交易平台毕业设计",
+  "mysqlVersion": "8.0.39",
+  "database": "yunji",
+  "databasePort": 3307,
+  "appPort": 8080,
+  "start": "PASS",
+  "stop": "PASS",
+  "restart": "PASS",
+  "finalStopped": true,
+  "portsReleased": true,
+  "originalMysqlServiceState": "Stopped",
+  "originalH2DataPreserved": true,
+  "jarSha256": "d682549bdc915ebd3168d07d9a0f54e5b28d64b1f0e1d3efb4e14b18d675b0b3",
+  "result": "PASS"
+}

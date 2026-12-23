@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-10-16T16:19:26.643560+00:00",
+  "desktopPath": "D:\\Desktop\\SpringBoot电商交易平台毕业设计",
+  "serverVersion": "8.0.39",
+  "host": "127.0.0.1",
+  "port": 3307,
+  "database": "yunji",
+  "account": "yunji_app@localhost",
+  "tls": "Ssl_cipher\tTLS_AES_256_GCM_SHA384",
+  "tables": [
+    "accounts\tInnoDB\tutf8mb4_bin",
+    "addresses\tInnoDB\tutf8mb4_bin",
+    "announcements\tInnoDB\tutf8mb4_bin",
+    "audit_logs\tInnoDB\tutf8mb4_bin",
+    "cart_lines\tInnoDB\tutf8mb4_bin",
+    "categories\tInnoDB\tutf8mb4_bin",
+    "coupon_claims\tInnoDB\tutf8mb4_bin",
+    "coupons\tInnoDB\tutf8mb4_bin",
+    "favorites\tInnoDB\tutf8mb4_bin",
+    "login_sessions\tInnoDB\tutf8mb4_bin",
+    "order_items\tInnoDB\tutf8mb4_bin",
+    "products\tInnoDB\tutf8mb4_bin",
+    "purchase_orders\tInnoDB\tutf8mb4_bin",
+    "reviews\tInnoDB\tutf8mb4_bin"
+  ],
+  "seedCounts": {
+    "accounts": 5,
+    "products": 26,
+    "purchase_orders": 12,
+    "categories": 6
+  },
+  "grants": [
+    "GRANT USAGE ON *.* TO `yunji_app`@`localhost`",
+    "GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, REFERENCES, INDEX, ALTER ON `yunji`.* TO `yunji_app`@`localhost`"
+  ],
+  "result": "PASS"
+}

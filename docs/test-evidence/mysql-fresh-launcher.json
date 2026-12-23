@@ -1,0 +1,20 @@
+{
+    "ExecutedAt":  "2026-10-17T00:15:13.6609121+08:00",
+    "PowerShell":  "5.1.26100.7705",
+    "Project":  "D:\\Documents\\Codex\\2026-10-15\\p-ri-n-g-boot\\work\\中文MySQL启动验收3",
+    "DbPort":  3308,
+    "AppPort":  8092,
+    "FirstInitialization":  true,
+    "Startup":  true,
+    "Health":  {
+                   "status":  "UP",
+                   "application":  "yunji-commerce"
+               },
+    "DatabaseConnection":  [
+                               "8.0.39\t3308\tyunji\tyunji_app@localhost",
+                               "Ssl_cipher\tTLS_AES_256_GCM_SHA384"
+                           ],
+    "GracefulShutdown":  true,
+    "ProcessesStopped":  true,
+    "Passed":  true
+}

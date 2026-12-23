@@ -1,0 +1,66 @@
+{
+  "baseUrl": "http://127.0.0.1:8091",
+  "generatedAt": "2026-11-16T02:10:23.099Z",
+  "passed": 14,
+  "total": 14,
+  "results": [
+    {
+      "case": "真实摄影首页与商品图片加载",
+      "result": "PASS"
+    },
+    {
+      "case": "订单详情加载有权限的业务时间线",
+      "result": "PASS"
+    },
+    {
+      "case": "买家从关联订单提交售后咨询",
+      "result": "PASS"
+    },
+    {
+      "case": "商家受理工单并发送回复",
+      "result": "PASS"
+    },
+    {
+      "case": "买家消息中心收到回复并跳转关联工单",
+      "result": "PASS"
+    },
+    {
+      "case": "商家提交解决方案",
+      "result": "PASS"
+    },
+    {
+      "case": "买家对未解决问题重新打开工单",
+      "result": "PASS"
+    },
+    {
+      "case": "管理员查看工单并参与三方沟通",
+      "result": "PASS"
+    },
+    {
+      "case": "手机售后对话、回复输入和返回列表可用",
+      "result": "PASS"
+    },
+    {
+      "case": "买家关闭工单且回复入口撤销",
+      "result": "PASS"
+    },
+    {
+      "case": "工单状态筛选与搜索可定位记录",
+      "result": "PASS"
+    },
+    {
+      "case": "消息全部已读与未读筛选同步更新",
+      "result": "PASS"
+    },
+    {
+      "case": "手机摄影首页和商品目录无横向溢出",
+      "result": "PASS"
+    },
+    {
+      "case": "新增页面无脚本错误或失败网络请求",
+      "result": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": []
+}

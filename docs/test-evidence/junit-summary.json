@@ -1,0 +1,61 @@
+{
+  "source": "Maven Surefire report: CommerceIntegrationTest",
+  "command": "mvn -Dtest=CommerceIntegrationTest test",
+  "environment": {
+    "os.name": "Windows 11",
+    "java.version": "23.0.2",
+    "java.vendor": "Oracle Corporation"
+  },
+  "database": "H2 in-memory",
+  "tests": 11,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "name": "editingDefaultAddressPreservesExactlyOneDefault",
+      "result": "PASS"
+    },
+    {
+      "name": "paymentShippingReceivingAndReviewUseStrictStates",
+      "result": "PASS"
+    },
+    {
+      "name": "expiredUnpaidOrderReleasesInventoryAndCouponOnlyOnce",
+      "result": "PASS"
+    },
+    {
+      "name": "adminCanOpenMerchantAndManageCouponCatalogWithoutElevatingPrivileges",
+      "result": "PASS"
+    },
+    {
+      "name": "validationAndProductModerationPreventBypasses",
+      "result": "PASS"
+    },
+    {
+      "name": "authorizationAndDisabledSessionsAreEnforced",
+      "result": "PASS"
+    },
+    {
+      "name": "passwordChangeRevokesAllExistingSessions",
+      "result": "PASS"
+    },
+    {
+      "name": "refundRejectRestoresStateAndApprovalRestoresInventory",
+      "result": "PASS"
+    },
+    {
+      "name": "orderSnapshotPreservesTheFullAllowedProductImagePath",
+      "result": "PASS"
+    },
+    {
+      "name": "checkoutIsIdempotentAndCancellationRestoresInventoryAndCoupon",
+      "result": "PASS"
+    },
+    {
+      "name": "excessiveOrderAmountReturnsValidationErrorWithoutConsumingStock",
+      "result": "PASS"
+    }
+  ],
+  "scope": "H2 regression; not a performance benchmark."
+}

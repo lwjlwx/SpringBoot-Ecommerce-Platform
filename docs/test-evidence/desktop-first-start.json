@@ -1,0 +1,41 @@
+{
+  "phase": "first-start",
+  "checkedAt": "2026-10-16T04:46:03.838Z",
+  "baseUrl": "http://127.0.0.1:8080",
+  "passed": 8,
+  "failed": 0,
+  "results": [
+    {
+      "case": "桌面运行包健康检查",
+      "result": "PASS"
+    },
+    {
+      "case": "一体 JAR 页面与图片 /",
+      "result": "PASS"
+    },
+    {
+      "case": "一体 JAR 页面与图片 /products/1",
+      "result": "PASS"
+    },
+    {
+      "case": "BUYER 从桌面运行包界面登录",
+      "result": "PASS"
+    },
+    {
+      "case": "MERCHANT 从桌面运行包界面登录",
+      "result": "PASS"
+    },
+    {
+      "case": "ADMIN 从桌面运行包界面登录",
+      "result": "PASS"
+    },
+    {
+      "case": "手机宽度无横向溢出且首页按钮可点击",
+      "result": "PASS"
+    },
+    {
+      "case": "生产运行包无页面脚本或资源请求错误",
+      "result": "PASS"
+    }
+  ]
+}

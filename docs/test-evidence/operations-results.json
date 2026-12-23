@@ -1,0 +1,31 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "results": [
+    {
+      "case": "管理员界面开通商家账号",
+      "result": "PASS"
+    },
+    {
+      "case": "商家发布商品并由管理员审核上架",
+      "result": "PASS"
+    },
+    {
+      "case": "管理员发券与买家领券",
+      "result": "PASS"
+    },
+    {
+      "case": "管理员发布公告并在商城展示",
+      "result": "PASS"
+    },
+    {
+      "case": "手机首页主要按钮不被插图遮挡",
+      "result": "PASS"
+    },
+    {
+      "case": "附加操作未产生JavaScript异常",
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

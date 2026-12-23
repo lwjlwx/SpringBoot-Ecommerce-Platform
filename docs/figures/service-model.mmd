@@ -1,0 +1,9 @@
+erDiagram
+  purchase_orders ||--o{ order_events : records
+  purchase_orders ||--o{ support_tickets : serves
+  support_tickets ||--|{ support_messages : contains
+  accounts ||--o{ notifications : receives
+  accounts ||--o{ support_tickets : buyer_or_merchant
+  accounts ||--o{ support_messages : sends
+  purchase_orders o|--o{ notifications : links
+  support_tickets o|--o{ notifications : links

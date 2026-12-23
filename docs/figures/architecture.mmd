@@ -1,0 +1,14 @@
+flowchart TB
+  subgraph UI[Vue 3 浏览器应用]
+    B[买家商城] --- M[商家工作台] --- A[管理后台]
+  end
+  UI -->|JSON / Authorization Bearer| API[Spring MVC 控制器与异常处理]
+  API --> SEC[Spring Security / 会话摘要验证]
+  SEC --> S[CommerceService + CustomerService / 归属与事务]
+  S --> AUTH[账号与会话]
+  S --> P[商品与审核]
+  S --> O[订单 库存 优惠券]
+  S --> OPS[运营统计 审计 工单 消息]
+  AUTH & P & O & OPS --> JPA[EntityManager / JPQL / 写锁]
+  JPA --> H2[(H2 文件数据库 默认演示)]
+  JPA -. mysql profile .-> MYSQL[(MySQL 独立数据库)]

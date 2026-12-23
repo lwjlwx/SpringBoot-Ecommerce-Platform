@@ -1,0 +1,35 @@
+erDiagram
+  accounts ||--o{ login_sessions : has
+  accounts ||--o{ products : merchant
+  categories ||--o{ products : classifies
+  accounts ||--o{ cart_lines : owns
+  products ||--o{ cart_lines : selected
+  accounts ||--o{ favorites : collects
+  products ||--o{ favorites : collected
+  accounts ||--o{ addresses : owns
+  accounts ||--o{ purchase_orders : buys
+  accounts ||--o{ purchase_orders : fulfills
+  purchase_orders ||--|{ order_items : contains
+  products ||--o{ order_items : snapshot_source
+  accounts ||--o{ coupon_claims : claims
+  coupons ||--o{ coupon_claims : defines
+  coupons o|--o{ purchase_orders : discounts
+  purchase_orders o|--o{ coupon_claims : occupies
+  order_items ||--o| reviews : reviewed
+  accounts ||--o{ reviews : writes
+  products ||--o{ reviews : receives
+  accounts o|--o{ audit_logs : operates
+  announcements { bigint id PK }
+  accounts { bigint id PK string username UK string role boolean enabled }
+  products { bigint id PK bigint merchant_id bigint category_id decimal price int stock long version }
+  purchase_orders { bigint id PK string order_no UK bigint buyer_id bigint merchant_id string request_key string status decimal pay_amount }
+  order_items { bigint id PK bigint order_id bigint product_id decimal price int quantity }
+
+purchase_orders ||--o{ order_events : records
+  purchase_orders ||--o{ support_tickets : serves
+  accounts ||--o{ support_tickets : buyer_or_merchant
+  support_tickets ||--|{ support_messages : contains
+  accounts ||--o{ support_messages : sends
+  accounts ||--o{ notifications : receives
+  purchase_orders o|--o{ notifications : links
+  support_tickets o|--o{ notifications : links

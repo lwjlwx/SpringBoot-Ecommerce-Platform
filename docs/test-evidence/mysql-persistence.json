@@ -1,0 +1,126 @@
+{
+  "server": "MySQL 8.0.39",
+  "database": "yunji_mysql_validation",
+  "databaseStoppedAndRestarted": true,
+  "applicationStoppedAndRestarted": true,
+  "tablesWithMatchingContentHash": 14,
+  "sessionSurvivedRestart": true,
+  "duplicateSeedData": false,
+  "result": "PASS",
+  "before": {
+    "accounts": {
+      "rows": 16,
+      "sha256": "29d580d38b6ebd6cc2842b764265c9d4166f308e3a743fba3a79f81feb0264e2"
+    },
+    "addresses": {
+      "rows": 12,
+      "sha256": "fc0d54aff048256a29bd581addfc4b7067d7497b4abb3287b27d3556a7f5fff3"
+    },
+    "announcements": {
+      "rows": 3,
+      "sha256": "4589aef8e078e6100c5017e05083f1769d1096d8fb131146b2695d046692b468"
+    },
+    "audit_logs": {
+      "rows": 71,
+      "sha256": "21b0724633c7e82740dec650cd2ed89b05fd653d81b1130b6e9ff43ed8858c19"
+    },
+    "cart_lines": {
+      "rows": 4,
+      "sha256": "bf2cb1e8e38970e8cfc3a1ce507eee544e21b5eed782b39cabd40da50daedc5d"
+    },
+    "categories": {
+      "rows": 6,
+      "sha256": "5c859366fa38edcfddaea539d2c0c95691d5e6a65087d0a8969cff833bfd2692"
+    },
+    "coupon_claims": {
+      "rows": 3,
+      "sha256": "99576f321b13fd937fc5ebebf4321c99c339a22da6b90123cde45236db619aa6"
+    },
+    "coupons": {
+      "rows": 5,
+      "sha256": "5038e91c17c5441900c17536939bc1d41772d70e9141e5af9d097fca74350ffc"
+    },
+    "favorites": {
+      "rows": 3,
+      "sha256": "b1ac45f8be10ef8c02cb7e954b76c2d17b4c6250b9482e621e3338feadc2a3f2"
+    },
+    "login_sessions": {
+      "rows": 19,
+      "sha256": "117745c842797325d3b1bf57e9c3d4665d1ff4c5fd89ec0cc17f91196dcff9f7"
+    },
+    "order_items": {
+      "rows": 24,
+      "sha256": "cf384a0805bbed000d1b026b7217060134f885c768e5df67db943f32d75537e5"
+    },
+    "products": {
+      "rows": 36,
+      "sha256": "56e5f2dc57568de3ac7119651f8d5c0c842cb9889f35ed3cad145346af78734d"
+    },
+    "purchase_orders": {
+      "rows": 22,
+      "sha256": "934312774e58ca304575409d709969e88139dcc7a6e6a8251047811263f689ab"
+    },
+    "reviews": {
+      "rows": 6,
+      "sha256": "cf88df82f8b3476299cfb04e0d88f1380ca60ac9b64933ee879ff45384de45de"
+    }
+  },
+  "after": {
+    "accounts": {
+      "rows": 16,
+      "sha256": "29d580d38b6ebd6cc2842b764265c9d4166f308e3a743fba3a79f81feb0264e2"
+    },
+    "addresses": {
+      "rows": 12,
+      "sha256": "fc0d54aff048256a29bd581addfc4b7067d7497b4abb3287b27d3556a7f5fff3"
+    },
+    "announcements": {
+      "rows": 3,
+      "sha256": "4589aef8e078e6100c5017e05083f1769d1096d8fb131146b2695d046692b468"
+    },
+    "audit_logs": {
+      "rows": 71,
+      "sha256": "21b0724633c7e82740dec650cd2ed89b05fd653d81b1130b6e9ff43ed8858c19"
+    },
+    "cart_lines": {
+      "rows": 4,
+      "sha256": "bf2cb1e8e38970e8cfc3a1ce507eee544e21b5eed782b39cabd40da50daedc5d"
+    },
+    "categories": {
+      "rows": 6,
+      "sha256": "5c859366fa38edcfddaea539d2c0c95691d5e6a65087d0a8969cff833bfd2692"
+    },
+    "coupon_claims": {
+      "rows": 3,
+      "sha256": "99576f321b13fd937fc5ebebf4321c99c339a22da6b90123cde45236db619aa6"
+    },
+    "coupons": {
+      "rows": 5,
+      "sha256": "5038e91c17c5441900c17536939bc1d41772d70e9141e5af9d097fca74350ffc"
+    },
+    "favorites": {
+      "rows": 3,
+      "sha256": "b1ac45f8be10ef8c02cb7e954b76c2d17b4c6250b9482e621e3338feadc2a3f2"
+    },
+    "login_sessions": {
+      "rows": 19,
+      "sha256": "117745c842797325d3b1bf57e9c3d4665d1ff4c5fd89ec0cc17f91196dcff9f7"
+    },
+    "order_items": {
+      "rows": 24,
+      "sha256": "cf384a0805bbed000d1b026b7217060134f885c768e5df67db943f32d75537e5"
+    },
+    "products": {
+      "rows": 36,
+      "sha256": "56e5f2dc57568de3ac7119651f8d5c0c842cb9889f35ed3cad145346af78734d"
+    },
+    "purchase_orders": {
+      "rows": 22,
+      "sha256": "934312774e58ca304575409d709969e88139dcc7a6e6a8251047811263f689ab"
+    },
+    "reviews": {
+      "rows": 6,
+      "sha256": "cf88df82f8b3476299cfb04e0d88f1380ca60ac9b64933ee879ff45384de45de"
+    }
+  }
+}

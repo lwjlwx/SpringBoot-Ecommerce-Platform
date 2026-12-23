@@ -1,0 +1,68 @@
+{
+  "source": "Maven Surefire report: MySqlCommerceIntegrationTest",
+  "command": "mvn -Dtest=MySqlCommerceIntegrationTest test",
+  "environment": {
+    "os.name": "Windows 11",
+    "java.version": "23.0.2",
+    "java.vendor": "Oracle Corporation"
+  },
+  "database": "MySQL 8.0.39",
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "name": "editingDefaultAddressPreservesExactlyOneDefault",
+      "result": "PASS"
+    },
+    {
+      "name": "paymentShippingReceivingAndReviewUseStrictStates",
+      "result": "PASS"
+    },
+    {
+      "name": "expiredUnpaidOrderReleasesInventoryAndCouponOnlyOnce",
+      "result": "PASS"
+    },
+    {
+      "name": "adminCanOpenMerchantAndManageCouponCatalogWithoutElevatingPrivileges",
+      "result": "PASS"
+    },
+    {
+      "name": "validationAndProductModerationPreventBypasses",
+      "result": "PASS"
+    },
+    {
+      "name": "authorizationAndDisabledSessionsAreEnforced",
+      "result": "PASS"
+    },
+    {
+      "name": "passwordChangeRevokesAllExistingSessions",
+      "result": "PASS"
+    },
+    {
+      "name": "refundRejectRestoresStateAndApprovalRestoresInventory",
+      "result": "PASS"
+    },
+    {
+      "name": "orderSnapshotPreservesTheFullAllowedProductImagePath",
+      "result": "PASS"
+    },
+    {
+      "name": "checkoutIsIdempotentAndCancellationRestoresInventoryAndCoupon",
+      "result": "PASS"
+    },
+    {
+      "name": "excessiveOrderAmountReturnsValidationErrorWithoutConsumingStock",
+      "result": "PASS"
+    },
+    {
+      "name": "databaseIsRealMySqlAndUsesDedicatedSchemaWithReadCommitted",
+      "result": "PASS"
+    }
+  ],
+  "scope": "Real MySQL on a dedicated disposable schema; 11 shared business scenarios and one vendor/schema/isolation assertion. Not a performance benchmark.",
+  "schemaName": "yunji_it_validation",
+  "transactionIsolation": "READ_COMMITTED",
+  "enableEnvironmentVariable": "YUNJI_MYSQL_TEST_ENABLED=true"
+}

@@ -1,0 +1,130 @@
+{
+  "browser": "Microsoft Edge via Playwright",
+  "baseUrl": "http://127.0.0.1:8091",
+  "passed": 30,
+  "failed": 0,
+  "results": [
+    {
+      "case": "公开页面 /",
+      "result": "PASS"
+    },
+    {
+      "case": "公开页面 /products",
+      "result": "PASS"
+    },
+    {
+      "case": "公开页面 /products/1",
+      "result": "PASS"
+    },
+    {
+      "case": "公开页面 /announcements",
+      "result": "PASS"
+    },
+    {
+      "case": "公开页面 /login",
+      "result": "PASS"
+    },
+    {
+      "case": "买家从登录页登录",
+      "result": "PASS"
+    },
+    {
+      "case": "买家页面 /cart",
+      "result": "PASS"
+    },
+    {
+      "case": "买家页面 /orders",
+      "result": "PASS"
+    },
+    {
+      "case": "买家页面 /favorites",
+      "result": "PASS"
+    },
+    {
+      "case": "买家页面 /coupons",
+      "result": "PASS"
+    },
+    {
+      "case": "买家页面 /addresses",
+      "result": "PASS"
+    },
+    {
+      "case": "买家页面 /profile",
+      "result": "PASS"
+    },
+    {
+      "case": "界面新增收货地址",
+      "result": "PASS"
+    },
+    {
+      "case": "商品详情加入购物车并下单",
+      "result": "PASS"
+    },
+    {
+      "case": "订单页模拟支付",
+      "result": "PASS"
+    },
+    {
+      "case": "商家登录与工作台",
+      "result": "PASS"
+    },
+    {
+      "case": "商家页面 /merchant/products",
+      "result": "PASS"
+    },
+    {
+      "case": "商家页面 /merchant/orders",
+      "result": "PASS"
+    },
+    {
+      "case": "商家界面发货",
+      "result": "PASS"
+    },
+    {
+      "case": "买家界面收货并评价",
+      "result": "PASS"
+    },
+    {
+      "case": "管理员登录与数据概览",
+      "result": "PASS"
+    },
+    {
+      "case": "管理页面 /admin/products",
+      "result": "PASS"
+    },
+    {
+      "case": "管理页面 /admin/orders",
+      "result": "PASS"
+    },
+    {
+      "case": "管理页面 /admin/users",
+      "result": "PASS"
+    },
+    {
+      "case": "管理页面 /admin/categories",
+      "result": "PASS"
+    },
+    {
+      "case": "管理页面 /admin/announcements",
+      "result": "PASS"
+    },
+    {
+      "case": "管理页面 /admin/coupons",
+      "result": "PASS"
+    },
+    {
+      "case": "管理页面 /admin/audit",
+      "result": "PASS"
+    },
+    {
+      "case": "手机布局无页面横向溢出",
+      "result": "PASS"
+    },
+    {
+      "case": "页面无JavaScript异常和失败资源请求",
+      "result": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": []
+}

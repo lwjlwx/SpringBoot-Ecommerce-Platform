@@ -1,0 +1,183 @@
+{
+  "baseUrl": "http://127.0.0.1:8091",
+  "runId": "6f593976f6f8",
+  "startedAt": "2026-10-16T07:14:09.398235+00:00",
+  "finishedAt": "2026-10-16T07:14:14.135097+00:00",
+  "scope": "Disposable MySQL demo database; vendor requires separate JDBC evidence",
+  "planned": 6,
+  "executed": 6,
+  "passed": 6,
+  "failed": 0,
+  "notRun": 0,
+  "setupError": null,
+  "results": [
+    {
+      "case": "中文及emoji资料完整往返",
+      "result": "PASS",
+      "evidence": {
+        "userId": 9,
+        "nickname": "中文昵称🌟🛒",
+        "addressId": 5,
+        "detail": "中文地址🏡，二单元📦"
+      },
+      "durationMs": 402
+    },
+    {
+      "case": "同买家同幂等键并发仅生成一单并扣减一次库存",
+      "result": "PASS",
+      "evidence": {
+        "responses": [
+          {
+            "httpStatus": 200,
+            "orderId": 16,
+            "orderStatus": "UNPAID",
+            "message": null
+          },
+          {
+            "httpStatus": 200,
+            "orderId": 16,
+            "orderStatus": "UNPAID",
+            "message": null
+          }
+        ],
+        "orderCount": 1,
+        "productId": 29,
+        "stockBefore": 10,
+        "stockAfter": 8,
+        "requestKey": "f26a81cb-1685-4694-a904-fbf636b846a9"
+      },
+      "durationMs": 577
+    },
+    {
+      "case": "同券两笔不同商品订单并发仅一笔占用",
+      "result": "PASS",
+      "evidence": {
+        "responses": [
+          {
+            "httpStatus": 200,
+            "orderId": 17,
+            "orderStatus": "UNPAID",
+            "message": null
+          },
+          {
+            "httpStatus": 400,
+            "orderId": null,
+            "orderStatus": null,
+            "message": "优惠券已被使用或占用"
+          }
+        ],
+        "couponId": 4,
+        "couponUsed": true,
+        "orderCount": 1,
+        "productIds": [
+          30,
+          31
+        ],
+        "stocksBefore": [
+          5,
+          5
+        ],
+        "stocksAfter": [
+          4,
+          5
+        ]
+      },
+      "durationMs": 863
+    },
+    {
+      "case": "支付与取消并发后订单状态和库存一致",
+      "result": "PASS",
+      "evidence": {
+        "responses": [
+          {
+            "httpStatus": 400,
+            "orderId": null,
+            "orderStatus": null,
+            "message": "当前订单状态不支持此操作"
+          },
+          {
+            "httpStatus": 200,
+            "orderId": 18,
+            "orderStatus": "CANCELLED",
+            "message": null
+          }
+        ],
+        "orderId": 18,
+        "finalStatus": "CANCELLED",
+        "productId": 32,
+        "stockBefore": 10,
+        "stockAfter": 10,
+        "salesAfter": 0
+      },
+      "durationMs": 531
+    },
+    {
+      "case": "同一退款并发批准仅恢复一次库存销量",
+      "result": "PASS",
+      "evidence": {
+        "responses": [
+          {
+            "httpStatus": 400,
+            "orderId": null,
+            "orderStatus": null,
+            "message": "当前订单状态不支持此操作"
+          },
+          {
+            "httpStatus": 200,
+            "orderId": 19,
+            "orderStatus": "REFUNDED",
+            "message": null
+          }
+        ],
+        "orderId": 19,
+        "finalStatus": "REFUNDED",
+        "productId": 33,
+        "stockBeforeRefund": 7,
+        "stockAfterRefund": 10,
+        "salesAfterRefund": 0
+      },
+      "durationMs": 587
+    },
+    {
+      "case": "两个买家多商品逆序购物车并发均成功",
+      "result": "PASS",
+      "evidence": {
+        "responses": [
+          {
+            "httpStatus": 200,
+            "orderId": 21,
+            "orderStatus": "UNPAID",
+            "message": null
+          },
+          {
+            "httpStatus": 200,
+            "orderId": 20,
+            "orderStatus": "UNPAID",
+            "message": null
+          }
+        ],
+        "productIds": [
+          34,
+          35
+        ],
+        "firstCartProductOrder": [
+          34,
+          35
+        ],
+        "secondCartProductOrder": [
+          35,
+          34
+        ],
+        "stocksBefore": [
+          10,
+          10
+        ],
+        "stocksAfter": [
+          8,
+          8
+        ]
+      },
+      "durationMs": 1081
+    }
+  ]
+}

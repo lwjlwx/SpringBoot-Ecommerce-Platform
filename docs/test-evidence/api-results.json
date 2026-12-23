@@ -1,0 +1,117 @@
+{
+  "baseUrl": "http://127.0.0.1:8080",
+  "passed": 22,
+  "failed": 0,
+  "results": [
+    {
+      "case": "公开健康检查",
+      "result": "PASS",
+      "durationMs": 46
+    },
+    {
+      "case": "未登录用户无法读取购物车",
+      "result": "PASS",
+      "durationMs": 4
+    },
+    {
+      "case": "错误密码被拒绝",
+      "result": "PASS",
+      "durationMs": 87
+    },
+    {
+      "case": "买家无权访问管理后台",
+      "result": "PASS",
+      "durationMs": 32
+    },
+    {
+      "case": "商家无权访问管理后台",
+      "result": "PASS",
+      "durationMs": 28
+    },
+    {
+      "case": "拒绝零数量购物车条目",
+      "result": "PASS",
+      "durationMs": 5
+    },
+    {
+      "case": "不能使用他人的收货地址",
+      "result": "PASS",
+      "durationMs": 32
+    },
+    {
+      "case": "服务端计算金额并忽略客户端伪造应付金额",
+      "result": "PASS",
+      "durationMs": 0
+    },
+    {
+      "case": "重复订单请求仅生成一单并仅扣减一次库存",
+      "result": "PASS",
+      "durationMs": 37
+    },
+    {
+      "case": "买家不能读取他人订单",
+      "result": "PASS",
+      "durationMs": 16
+    },
+    {
+      "case": "未支付订单不能提前收货",
+      "result": "PASS",
+      "durationMs": 15
+    },
+    {
+      "case": "买家不能执行商家发货",
+      "result": "PASS",
+      "durationMs": 14
+    },
+    {
+      "case": "订单模拟支付成功",
+      "result": "PASS",
+      "durationMs": 21
+    },
+    {
+      "case": "商家录入物流并发货",
+      "result": "PASS",
+      "durationMs": 9
+    },
+    {
+      "case": "买家确认收货",
+      "result": "PASS",
+      "durationMs": 6
+    },
+    {
+      "case": "完成订单可以评价",
+      "result": "PASS",
+      "durationMs": 31
+    },
+    {
+      "case": "同一订单商品不能重复评价",
+      "result": "PASS",
+      "durationMs": 5
+    },
+    {
+      "case": "买家申请退款",
+      "result": "PASS",
+      "durationMs": 30
+    },
+    {
+      "case": "商家批准退款",
+      "result": "PASS",
+      "durationMs": 29
+    },
+    {
+      "case": "退款后订单状态与库存恢复一致",
+      "result": "PASS",
+      "durationMs": 18
+    },
+    {
+      "case": "两个买家并发争抢最后一件库存不超卖",
+      "result": "PASS",
+      "durationMs": 58
+    },
+    {
+      "case": "禁用用户现有会话失效",
+      "result": "PASS",
+      "durationMs": 24
+    }
+  ]
+}

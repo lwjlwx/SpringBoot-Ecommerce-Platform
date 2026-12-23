@@ -1,0 +1,15 @@
+stateDiagram-v2
+  [*] --> UNPAID: 下单 / 占库存
+  UNPAID --> PAID: 买家模拟支付
+  UNPAID --> CANCELLED: 取消或超时 / 还库存和券
+  PAID --> SHIPPED: 商家发货
+  SHIPPED --> COMPLETED: 买家收货
+  PAID --> REFUND_REQUESTED: 申请退款
+  SHIPPED --> REFUND_REQUESTED: 申请退款
+  COMPLETED --> REFUND_REQUESTED: 收货后7天内申请
+  REFUND_REQUESTED --> REFUNDED: 商家批准 / 还库存减销量
+  REFUND_REQUESTED --> PAID: 拒绝且原状态为已付
+  REFUND_REQUESTED --> SHIPPED: 拒绝且原状态为已发货
+  REFUND_REQUESTED --> COMPLETED: 拒绝且原状态为已完成
+  CANCELLED --> [*]
+  REFUNDED --> [*]
